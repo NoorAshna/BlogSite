@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* React Quill Editor Styles */
+.ql-toolbar {
+  @apply bg-background border-slate-600 rounded-t-lg;
+}
+
+.ql-container {
+  @apply bg-background border-slate-600 rounded-b-lg min-h-[300px] text-base;
+}
+
+.ql-editor {
+  @apply text-slate-100 min-h-[300px];
+}
+
+.ql-editor.ql-blank::before {
+  @apply text-slate-400 not-italic;
+}
+
+.ql-stroke {
+  stroke: #94a3b8;
+}
+
+.ql-fill {
+  fill: #94a3b8;
+}
+
+.ql-picker-label {
+  @apply text-slate-400;
+}
+
+.ql-picker-options {
+  @apply bg-surface border-slate-600;
+}
+
+.ql-editor h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 1.5rem 0 1rem;
+}
+
+.ql-editor h2 {
+  font-size: 1.875rem;
+  font-weight: 600;
+  margin: 1.25rem 0 0.75rem;
+}
+
+.ql-editor h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 1rem 0 0.5rem;
+}
+
+.ql-editor h4 {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.ql-editor h5 {
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+.ql-editor h6 {
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.ql-editor .ql-syntax {
+  @apply bg-background text-slate-200 p-4 rounded-lg overflow-x-auto font-mono text-sm;
+
+}
+
+.ql-editor blockquote {
+  border-left: 4px solid rgb(99 102 241);
+  padding-left: 1rem;
+  color: rgb(148 163 184);
+  font-style: italic;
+}
